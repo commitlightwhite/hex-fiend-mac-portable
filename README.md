@@ -62,3 +62,4 @@ Most mornings start with a dump opened straight from the file dialog. The templa
 HEX Fiend Mac Portable is an independent packaging effort; Hex Fiend is a separate project and its name and marks belong to its respective owners. This page is not affiliated with or endorsed by them. Behaviour may differ between builds and Windows versions.
 
 <!-- m:6c88aa585e -->
+
